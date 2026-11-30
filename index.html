@@ -3,113 +3,148 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Helping Hands Neurodiversity Foundation</title>
-  <style>
-    :root {
-      --primary: #4A90E2;
-      --secondary: #7ED321;
-      --accent: #F5A623;
-      --text: #333;
-      --bg: #f8f9fa;
-    }
-    body {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      line-height: 1.6;
-      color: var(--text);
-      background: var(--bg);
-      margin: 0;
-      padding: 0;
-    }
-    header {
-      background: linear-gradient(135deg, var(--primary), #357ABD);
-      color: white;
-      text-align: center;
-      padding: 2rem 1rem;
-    }
-    header h1 { margin: 0; font-size: 2.2rem; }
-    header p { font-size: 1.2rem; margin: 0.5rem 0 0; }
-    nav {
-      background: #2c3e50;
-      padding: 0.5rem;
-      text-align: center;
-    }
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin: 0 1rem;
-      font-weight: 500;
-    }
-    nav a:hover { text-decoration: underline; }
-    .container {
-      max-width: 900px;
-      margin: 2rem auto;
-      padding: 0 1rem;
-    }
-    section {
-      background: white;
-      margin-bottom: 2rem;
-      padding: 1.5rem;
-      border-radius: 8px;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-    }
-    h2 { color: var(--primary); border-bottom: 2px solid var(--secondary); padding-bottom: 0.5rem; }
-    .logo-placeholder {
-      text-align: center;
-      margin: 1rem 0;
-      font-style: italic;
-      color: #666;
-    }
-    footer {
-      background: #2c3e50;
-      color: white;
-      text-align: center;
-      padding: 1rem;
-      margin-top: 2rem;
-    }
-    @media (max-width: 600px) {
-      header h1 { font-size: 1.6rem; }
-      nav a { display: block; margin: 0.5rem 0; }
-    }
-  </style>
+  <title>Helping Hands Neurodiversity Foundation | Empowering Neurodivergent Individuals</title>
+  <meta name="description" content="Helping Hands Neurodiversity Foundation empowers neurodivergent individuals and families across Alabama with education, resources, advocacy, and community support.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="logo.jpg">
 </head>
 <body>
   <header>
-    <h1>Helping Hands Neurodiversity Foundation</h1>
-    <p>Helping Hands for Every Mind</p>
-  </header>
-  <nav>
-    <a href="#about">About</a>
-    <a href="#services">Services</a>
-    <a href="#contact">Contact</a>
-  </nav>
-  <div class="container">
-    <section id="home">
-      <div class="logo-placeholder">[Logo: Colorful puzzle-piece brain held by two hands]</div>
-      <p><strong>Supporting neurodivergent individuals and families in Saraland and the greater Mobile area through early intervention, services, and community.</strong></p>
-    </section>
-    <section id="about">
-      <h2>About Us</h2>
-      <p>Helping Hands Neurodiversity Foundation is a 501(c)(3) charitable organization (EIN 42-3238706), tax-exempt since September 2026. We focus on developmentally disabled centers and services (NTEE P82).</p>
-      <p><strong>Our Mission:</strong> To provide developmentally appropriate centers, services, and support for neurodivergent children, adults, and their families.</p>
-    </section>
-    <section id="services">
-      <h2>Our Focus</h2>
-      <ul>
-        <li>Early intervention services</li>
-        <li>Developmental disability support</li>
-        <li>Community-based care and resources</li>
+    <nav class="nav-container">
+      <a href="index.html" class="logo-link">
+        <img src="logo.jpg" alt="Helping Hands Neurodiversity Foundation Logo">
+      </a>
+      <button class="mobile-menu-btn" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="core-values.html">Core Values</a></li>
+        <li><a href="childcare-training.html">Childcare Training</a></li>
+        <li><a href="programs.html">Programs</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="charitable-giving.html">Give</a></li>
+        <li><a href="get-involved.html">Get Involved</a></li>
+        <li><a href="contact.html">Contact</a></li>
       </ul>
-    </section>
-    <section id="contact">
-      <h2>Contact</h2>
-      <p><strong>Address:</strong><br>
-      231 Clark Ave<br>
-      Saraland, AL 36571-2558</p>
-      <p><strong>Phone:</strong> (251) 288-0194</p>
-    </section>
-  </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Helping Hands for Every Mind</h1>
+      <p>Empowering neurodivergent individuals and strengthening the families and communities that support them — with a special commitment to rural and underserved communities throughout Alabama.</p>
+      <a href="childcare-training.html" class="btn btn-primary">Explore Our Signature Initiative</a>
+      <a href="get-involved.html" class="btn btn-secondary">Get Involved</a>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2 class="section-title">Our Mission</h2>
+      <p class="section-subtitle">Dedicated to creating environments where every individual is respected, valued, supported, and given the opportunity to reach their fullest potential.</p>
+      
+      <div class="mission-vision">
+        <div class="mission-box">
+          <h3>Our Mission</h3>
+          <p>Helping Hands Neurodiversity Foundation is dedicated to empowering neurodivergent individuals and individuals with developmental disabilities while strengthening the families and communities that support them.</p>
+          <p style="margin-top: 16px;">We strive to increase access to education, resources, advocacy, community-based support, and inclusive opportunities, with a special commitment to rural and underserved communities throughout Alabama.</p>
+        </div>
+        <div class="vision-box">
+          <h3>Our Vision</h3>
+          <p>We envision a world where neurodiversity is understood, differences are embraced, families are empowered, and individuals of all abilities have equitable access to opportunities, resources, education, and meaningful participation in their communities.</p>
+          <p style="margin-top: 16px;">We aspire to build stronger, more inclusive communities where no family feels alone and every individual has the opportunity to thrive throughout every stage of life.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: #f0fdfa;">
+    <div class="container">
+      <h2 class="section-title">Signature Initiative</h2>
+      <p class="section-subtitle">Neurodiversity-Informed Childcare Training Initiative — building capacity in early childhood educators and caregivers across Alabama.</p>
+      
+      <div class="card featured" style="max-width: 900px; margin: 0 auto; text-align: center;">
+        <img src="imagine_images/855ceb5a-cbf5-4c8d-a8b9-7e632e196ed6.jpg" alt="Neurodiversity-informed childcare classroom" style="border-radius: 12px; margin-bottom: 24px;">
+        <h3>Equipping Caregivers to Support Every Child</h3>
+        <p>Our flagship program provides practical, evidence-informed training for childcare providers, educators, and caregivers so they can create inclusive, supportive environments for neurodivergent children from the earliest years.</p>
+        <a href="childcare-training.html" class="btn btn-primary" style="margin-top: 24px;">Learn About the Training Initiative</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2 class="section-title">How We Help</h2>
+      <p class="section-subtitle">Through education, outreach, collaboration, and community engagement, we expand access to the supports families need.</p>
+      
+      <div class="card-grid">
+        <div class="card">
+          <h3>Education & Training</h3>
+          <p>Professional development for educators, childcare providers, and families to better understand and support neurodiversity.</p>
+        </div>
+        <div class="card">
+          <h3>Resources & Advocacy</h3>
+          <p>Connecting families to local resources, navigating systems, and advocating for inclusive policies and practices.</p>
+        </div>
+        <div class="card">
+          <h3>Community Support</h3>
+          <p>Building networks of support so no family feels alone, with a focus on rural and underserved areas of Alabama.</p>
+        </div>
+        <div class="card">
+          <h3>Inclusive Opportunities</h3>
+          <p>Increasing access to meaningful participation in education, recreation, and community life for individuals of all abilities.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: var(--navy); color: white; text-align: center;">
+    <div class="container">
+      <h2 style="font-size: 2.2rem; margin-bottom: 16px;">Ready to Make a Difference?</h2>
+      <p style="font-size: 1.15rem; max-width: 600px; margin: 0 auto 32px; opacity: 0.9;">Join us in building stronger, more inclusive communities across Alabama.</p>
+      <a href="get-involved.html" class="btn btn-primary">Get Involved Today</a>
+      <a href="contact.html" class="btn btn-secondary" style="border-color: white; color: white;">Contact Us</a>
+    </div>
+  </section>
+
   <footer>
-    <p>&copy; 2026 Helping Hands Neurodiversity Foundation. Contributions are tax-deductible.</p>
+    <div class="container">
+      <div class="footer-content">
+        <div>
+          <h4>Helping Hands</h4>
+          <p>Empowering neurodivergent individuals and strengthening families across Alabama.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="childcare-training.html">Childcare Training</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="resources.html">Resources</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Get Involved</h4>
+          <ul>
+            <li><a href="get-involved.html">Donate</a></li>
+            <li><a href="get-involved.html">Volunteer</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <p>Serving rural and underserved communities throughout Alabama.</p>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>&copy; 2026 Helping Hands Neurodiversity Foundation. All rights reserved. | A non-profit organization.</p>
+      </div>
+    </div>
   </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
