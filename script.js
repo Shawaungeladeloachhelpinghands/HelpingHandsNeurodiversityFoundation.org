@@ -4,24 +4,18 @@ document.addEventListener('DOMContentLoaded', () => {
   const navLinks = document.querySelector('.nav-links');
 
   if (menuBtn && navLinks) {
+    const setOpen = (open) => {
+      navLinks.classList.toggle('active', open);
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    };
+
+    menuBtn.setAttribute('aria-expanded', 'false');
     menuBtn.addEventListener('click', () => {
-      navLinks.classList.toggle('active');
+      setOpen(!navLinks.classList.contains('active'));
     });
 
-    // Close menu when a link is clicked
     navLinks.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => {
-        navLinks.classList.remove('active');
-      });
+      link.addEventListener('click', () => setOpen(false));
     });
   }
-
-  // Simple form handling (prevent default for demo)
-  document.querySelectorAll('form').forEach(form => {
-    form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      alert('Thank you for your interest! This is a demo form. In a live site, this would be submitted.');
-      form.reset();
-    });
-  });
 });
