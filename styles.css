@@ -84,7 +84,7 @@ header {
 }
 
 .logo-link img {
-  height: 72px;
+  height: 100px;
   width: auto;
   display: block;
 }
@@ -393,7 +393,7 @@ footer {
   }
 
   .logo-link img {
-    height: 56px;
+    height: 68px;
   }
 
   .nav-container {
